@@ -1,1895 +1,2040 @@
 {
-  "updatedAt": "2026-11-30T23:23:42.726Z",
-  "publishedDate": "30 Nov 2026",
+  "updatedAt": "2026-12-01T02:47:49.217Z",
+  "publishedDate": "01 Dec 2026",
   "source": "Binance P2P & CoinGecko Spot",
-  "usdtBaseRate": 354.13,
+  "usdtBaseRate": 353.79,
   "spotPrices": {
     "USDT": 1,
     "USDC": 1,
-    "BNB": 554.37,
-    "XRP": 0.943722,
-    "BTC": 59656,
-    "ETH": 1668.54,
-    "NEAR": 3.11,
-    "SOL": 72.28,
-    "SUI": 0.669515,
-    "ADA": 0.14744,
-    "DOT": 0.662887,
-    "DOGE": 0.059377,
-    "AVAX": 6.59
+    "BNB": 560.45,
+    "LINK": 9.33,
+    "AVAX": 6.66,
+    "XRP": 0.951548,
+    "ETH": 1688.58,
+    "SOL": 73.46,
+    "BTC": 60252,
+    "ADA": 0.150925,
+    "NEAR": 3.26,
+    "DOGE": 0.060319,
+    "SUI": 0.67935,
+    "DOT": 0.675577
   },
-  "count": 117,
+  "count": 126,
   "prices": [
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 354.84,
-      "sellPrice": 353.42,
-      "date": "2026-11-30",
+      "buyPrice": 354.5,
+      "sellPrice": 353.08,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 354.13,
+      "effectivePrice": 353.79,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 354.66,
-      "sellPrice": 353.24,
-      "date": "2026-11-30",
+      "buyPrice": 354.32,
+      "sellPrice": 352.91,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.95,
+      "effectivePrice": 353.62,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 354.48,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.14,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.77,
+      "effectivePrice": 353.44,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 354.31,
-      "sellPrice": 352.89,
-      "date": "2026-11-30",
+      "buyPrice": 353.97,
+      "sellPrice": 352.55,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.6,
+      "effectivePrice": 353.26,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 354.66,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.32,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.87,
+      "effectivePrice": 353.52,
       "spreadPercent": 0.45
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 354.13,
-      "sellPrice": 352.71,
-      "date": "2026-11-30",
+      "buyPrice": 353.79,
+      "sellPrice": 352.37,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.42,
+      "effectivePrice": 353.08,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 353.95,
-      "sellPrice": 352.54,
-      "date": "2026-11-30",
+      "buyPrice": 353.61,
+      "sellPrice": 352.2,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.25,
+      "effectivePrice": 352.9,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 353.95,
-      "sellPrice": 352.36,
-      "date": "2026-11-30",
+      "buyPrice": 353.61,
+      "sellPrice": 352.02,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.15,
+      "effectivePrice": 352.81,
       "spreadPercent": 0.45
     },
     {
       "asset": "USDT",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 354.48,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.14,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.77,
+      "effectivePrice": 353.44,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 354.84,
-      "sellPrice": 353.42,
-      "date": "2026-11-30",
+      "buyPrice": 354.5,
+      "sellPrice": 353.08,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 354.13,
+      "effectivePrice": 353.79,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 354.66,
-      "sellPrice": 353.24,
-      "date": "2026-11-30",
+      "buyPrice": 354.32,
+      "sellPrice": 352.91,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.95,
+      "effectivePrice": 353.62,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 354.48,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.14,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.77,
+      "effectivePrice": 353.44,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 354.31,
-      "sellPrice": 352.89,
-      "date": "2026-11-30",
+      "buyPrice": 353.97,
+      "sellPrice": 352.55,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.6,
+      "effectivePrice": 353.26,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 354.66,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.32,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.87,
+      "effectivePrice": 353.52,
       "spreadPercent": 0.45
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 354.13,
-      "sellPrice": 352.71,
-      "date": "2026-11-30",
+      "buyPrice": 353.79,
+      "sellPrice": 352.37,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.42,
+      "effectivePrice": 353.08,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 353.95,
-      "sellPrice": 352.54,
-      "date": "2026-11-30",
+      "buyPrice": 353.61,
+      "sellPrice": 352.2,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.25,
+      "effectivePrice": 352.9,
       "spreadPercent": 0.4
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 353.95,
-      "sellPrice": 352.36,
-      "date": "2026-11-30",
+      "buyPrice": 353.61,
+      "sellPrice": 352.02,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.15,
+      "effectivePrice": 352.81,
       "spreadPercent": 0.45
     },
     {
       "asset": "USDC",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 354.48,
-      "sellPrice": 353.07,
-      "date": "2026-11-30",
+      "buyPrice": 354.14,
+      "sellPrice": 352.73,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 353.77,
+      "effectivePrice": 353.44,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 196711.69,
-      "sellPrice": 195926.41,
-      "date": "2026-11-30",
+      "buyPrice": 198678.17,
+      "sellPrice": 197885.04,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196319.05,
+      "effectivePrice": 198281.61,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 196613.53,
-      "sellPrice": 195828.25,
-      "date": "2026-11-30",
+      "buyPrice": 198579.03,
+      "sellPrice": 197785.9,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196220.89,
+      "effectivePrice": 198182.46,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 196515.37,
-      "sellPrice": 195730.09,
-      "date": "2026-11-30",
+      "buyPrice": 198479.89,
+      "sellPrice": 197686.76,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196122.73,
+      "effectivePrice": 198083.33,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 196417.21,
-      "sellPrice": 195631.93,
-      "date": "2026-11-30",
+      "buyPrice": 198380.75,
+      "sellPrice": 197587.62,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196024.57,
+      "effectivePrice": 197984.18,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 196613.53,
-      "sellPrice": 195730.09,
-      "date": "2026-11-30",
+      "buyPrice": 198579.03,
+      "sellPrice": 197686.76,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196171.81,
+      "effectivePrice": 198132.9,
       "spreadPercent": 0.45
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 196319.05,
-      "sellPrice": 195533.77,
-      "date": "2026-11-30",
+      "buyPrice": 198281.61,
+      "sellPrice": 197488.48,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 195926.41,
+      "effectivePrice": 197885.04,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 196220.89,
-      "sellPrice": 195435.61,
-      "date": "2026-11-30",
+      "buyPrice": 198182.46,
+      "sellPrice": 197389.34,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 195828.25,
+      "effectivePrice": 197785.9,
       "spreadPercent": 0.4
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 196220.89,
-      "sellPrice": 195337.45,
-      "date": "2026-11-30",
+      "buyPrice": 198182.46,
+      "sellPrice": 197290.2,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 195779.17,
+      "effectivePrice": 197736.33,
       "spreadPercent": 0.45
     },
     {
       "asset": "BNB",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 196515.37,
-      "sellPrice": 195730.09,
-      "date": "2026-11-30",
+      "buyPrice": 198479.89,
+      "sellPrice": 197686.76,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 196122.73,
+      "effectivePrice": 198083.33,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "Binance",
+      "buyPrice": 3307.46,
+      "sellPrice": 3294.26,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3300.86,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "Bybit",
+      "buyPrice": 3305.81,
+      "sellPrice": 3292.61,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3299.21,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "OKX",
+      "buyPrice": 3304.16,
+      "sellPrice": 3290.96,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3297.56,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "KuCoin",
+      "buyPrice": 3302.51,
+      "sellPrice": 3289.31,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3295.91,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "HTX",
+      "buyPrice": 3305.81,
+      "sellPrice": 3290.96,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3298.39,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "Bitget",
+      "buyPrice": 3300.86,
+      "sellPrice": 3287.66,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3294.26,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "Gate.io",
+      "buyPrice": 3299.21,
+      "sellPrice": 3286.01,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3292.61,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "MEXC",
+      "buyPrice": 3299.21,
+      "sellPrice": 3284.36,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3291.78,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "LINK",
+      "fiat": "LKR",
+      "exchange": "Market Average",
+      "buyPrice": 3304.16,
+      "sellPrice": 3290.96,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 3297.56,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "Binance",
+      "buyPrice": 2360.95,
+      "sellPrice": 2351.53,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2356.24,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "Bybit",
+      "buyPrice": 2359.78,
+      "sellPrice": 2350.35,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2355.07,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "OKX",
+      "buyPrice": 2358.6,
+      "sellPrice": 2349.17,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2353.89,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "KuCoin",
+      "buyPrice": 2357.42,
+      "sellPrice": 2347.99,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2352.7,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "HTX",
+      "buyPrice": 2359.78,
+      "sellPrice": 2349.17,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2354.48,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "Bitget",
+      "buyPrice": 2356.24,
+      "sellPrice": 2346.82,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2351.53,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "Gate.io",
+      "buyPrice": 2355.06,
+      "sellPrice": 2345.64,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2350.35,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "MEXC",
+      "buyPrice": 2355.06,
+      "sellPrice": 2344.46,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2349.76,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "AVAX",
+      "fiat": "LKR",
+      "exchange": "Market Average",
+      "buyPrice": 2358.6,
+      "sellPrice": 2349.17,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 2353.89,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 334.87,
-      "sellPrice": 333.53,
-      "date": "2026-11-30",
+      "buyPrice": 337.32,
+      "sellPrice": 335.97,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 334.2,
+      "effectivePrice": 336.64,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 334.7,
-      "sellPrice": 333.36,
-      "date": "2026-11-30",
+      "buyPrice": 337.15,
+      "sellPrice": 335.81,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 334.03,
+      "effectivePrice": 336.48,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 334.53,
-      "sellPrice": 333.2,
-      "date": "2026-11-30",
+      "buyPrice": 336.98,
+      "sellPrice": 335.64,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.87,
+      "effectivePrice": 336.31,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 334.37,
-      "sellPrice": 333.03,
-      "date": "2026-11-30",
+      "buyPrice": 336.82,
+      "sellPrice": 335.47,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.7,
+      "effectivePrice": 336.14,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 334.7,
-      "sellPrice": 333.2,
-      "date": "2026-11-30",
+      "buyPrice": 337.15,
+      "sellPrice": 335.64,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.95,
+      "effectivePrice": 336.39,
       "spreadPercent": 0.45
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 334.2,
-      "sellPrice": 332.86,
-      "date": "2026-11-30",
+      "buyPrice": 336.65,
+      "sellPrice": 335.3,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.53,
+      "effectivePrice": 335.98,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 334.03,
-      "sellPrice": 332.7,
-      "date": "2026-11-30",
+      "buyPrice": 336.48,
+      "sellPrice": 335.13,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.37,
+      "effectivePrice": 335.81,
       "spreadPercent": 0.4
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 334.03,
-      "sellPrice": 332.53,
-      "date": "2026-11-30",
+      "buyPrice": 336.48,
+      "sellPrice": 334.96,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.28,
+      "effectivePrice": 335.72,
       "spreadPercent": 0.45
     },
     {
       "asset": "XRP",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 334.53,
-      "sellPrice": 333.2,
-      "date": "2026-11-30",
+      "buyPrice": 336.98,
+      "sellPrice": 335.64,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 333.87,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "Binance",
-      "buyPrice": 21168231.24,
-      "sellPrice": 21083727.32,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21125979.28,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "Bybit",
-      "buyPrice": 21157668.25,
-      "sellPrice": 21073164.33,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21115416.29,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "OKX",
-      "buyPrice": 21147105.26,
-      "sellPrice": 21062601.34,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21104853.3,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "KuCoin",
-      "buyPrice": 21136542.27,
-      "sellPrice": 21052038.35,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21094290.31,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "HTX",
-      "buyPrice": 21157668.25,
-      "sellPrice": 21062601.34,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21110134.8,
-      "spreadPercent": 0.45
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "Bitget",
-      "buyPrice": 21125979.28,
-      "sellPrice": 21041475.36,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21083727.32,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "Gate.io",
-      "buyPrice": 21115416.29,
-      "sellPrice": 21030912.37,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21073164.33,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "MEXC",
-      "buyPrice": 21115416.29,
-      "sellPrice": 21020349.38,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21067882.84,
-      "spreadPercent": 0.45
-    },
-    {
-      "asset": "BTC",
-      "fiat": "LKR",
-      "exchange": "Market Average",
-      "buyPrice": 21147105.26,
-      "sellPrice": 21062601.34,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 21104853.3,
+      "effectivePrice": 336.31,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 592061.83,
-      "sellPrice": 589698.31,
-      "date": "2026-11-30",
+      "buyPrice": 598597.52,
+      "sellPrice": 596207.91,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 590880.07,
+      "effectivePrice": 597402.72,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 591766.39,
-      "sellPrice": 589402.87,
-      "date": "2026-11-30",
+      "buyPrice": 598298.82,
+      "sellPrice": 595909.21,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 590584.63,
+      "effectivePrice": 597104.01,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 591470.95,
-      "sellPrice": 589107.43,
-      "date": "2026-11-30",
+      "buyPrice": 598000.12,
+      "sellPrice": 595610.51,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 590289.19,
+      "effectivePrice": 596805.31,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 591175.51,
-      "sellPrice": 588811.99,
-      "date": "2026-11-30",
+      "buyPrice": 597701.42,
+      "sellPrice": 595311.81,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 589993.75,
+      "effectivePrice": 596506.61,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 591766.39,
-      "sellPrice": 589107.43,
-      "date": "2026-11-30",
+      "buyPrice": 598298.82,
+      "sellPrice": 595610.51,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 590436.91,
+      "effectivePrice": 596954.67,
       "spreadPercent": 0.45
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 590880.07,
-      "sellPrice": 588516.55,
-      "date": "2026-11-30",
+      "buyPrice": 597402.72,
+      "sellPrice": 595013.11,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 589698.31,
+      "effectivePrice": 596207.92,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 590584.63,
-      "sellPrice": 588221.11,
-      "date": "2026-11-30",
+      "buyPrice": 597104.02,
+      "sellPrice": 594714.41,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 589402.87,
+      "effectivePrice": 595909.22,
       "spreadPercent": 0.4
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 590584.63,
-      "sellPrice": 587925.67,
-      "date": "2026-11-30",
+      "buyPrice": 597104.02,
+      "sellPrice": 594415.7,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 589255.15,
+      "effectivePrice": 595759.86,
       "spreadPercent": 0.45
     },
     {
       "asset": "ETH",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 591470.95,
-      "sellPrice": 589107.43,
-      "date": "2026-11-30",
+      "buyPrice": 598000.12,
+      "sellPrice": 595610.51,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 590289.19,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "Binance",
-      "buyPrice": 1103.55,
-      "sellPrice": 1099.14,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1101.35,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "Bybit",
-      "buyPrice": 1103,
-      "sellPrice": 1098.59,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1100.8,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "OKX",
-      "buyPrice": 1102.45,
-      "sellPrice": 1098.04,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1100.24,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "KuCoin",
-      "buyPrice": 1101.89,
-      "sellPrice": 1097.49,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1099.69,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "HTX",
-      "buyPrice": 1103,
-      "sellPrice": 1098.04,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1100.52,
-      "spreadPercent": 0.45
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "Bitget",
-      "buyPrice": 1101.34,
-      "sellPrice": 1096.94,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1099.14,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "Gate.io",
-      "buyPrice": 1100.79,
-      "sellPrice": 1096.39,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1098.59,
-      "spreadPercent": 0.4
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "MEXC",
-      "buyPrice": 1100.79,
-      "sellPrice": 1095.84,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1098.32,
-      "spreadPercent": 0.45
-    },
-    {
-      "asset": "NEAR",
-      "fiat": "LKR",
-      "exchange": "Market Average",
-      "buyPrice": 1102.45,
-      "sellPrice": 1098.04,
-      "date": "2026-11-30",
-      "paymentMethods": [
-        "Bank Transfer",
-        "Commercial Bank",
-        "FriMi",
-        "Sampath Vishwa"
-      ],
-      "effectivePrice": 1100.24,
+      "effectivePrice": 596805.31,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 25647.71,
-      "sellPrice": 25545.32,
-      "date": "2026-11-30",
+      "buyPrice": 26041.39,
+      "sellPrice": 25937.43,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25596.51,
+      "effectivePrice": 25989.41,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 25634.91,
-      "sellPrice": 25532.53,
-      "date": "2026-11-30",
+      "buyPrice": 26028.4,
+      "sellPrice": 25924.44,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25583.72,
+      "effectivePrice": 25976.42,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 25622.11,
-      "sellPrice": 25519.73,
-      "date": "2026-11-30",
+      "buyPrice": 26015.4,
+      "sellPrice": 25911.45,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25570.92,
+      "effectivePrice": 25963.43,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 25609.31,
-      "sellPrice": 25506.93,
-      "date": "2026-11-30",
+      "buyPrice": 26002.41,
+      "sellPrice": 25898.45,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25558.12,
+      "effectivePrice": 25950.43,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 25634.91,
-      "sellPrice": 25519.73,
-      "date": "2026-11-30",
+      "buyPrice": 26028.4,
+      "sellPrice": 25911.45,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25577.32,
+      "effectivePrice": 25969.93,
       "spreadPercent": 0.45
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 25596.52,
-      "sellPrice": 25494.13,
-      "date": "2026-11-30",
+      "buyPrice": 25989.41,
+      "sellPrice": 25885.46,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25545.33,
+      "effectivePrice": 25937.43,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 25583.72,
-      "sellPrice": 25481.33,
-      "date": "2026-11-30",
+      "buyPrice": 25976.42,
+      "sellPrice": 25872.46,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25532.53,
+      "effectivePrice": 25924.44,
       "spreadPercent": 0.4
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 25583.72,
-      "sellPrice": 25468.53,
-      "date": "2026-11-30",
+      "buyPrice": 25976.42,
+      "sellPrice": 25859.47,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25526.13,
+      "effectivePrice": 25917.94,
       "spreadPercent": 0.45
     },
     {
       "asset": "SOL",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 25622.11,
-      "sellPrice": 25519.73,
-      "date": "2026-11-30",
+      "buyPrice": 26015.4,
+      "sellPrice": 25911.45,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 25570.92,
+      "effectivePrice": 25963.43,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 237.57,
-      "sellPrice": 236.62,
-      "date": "2026-11-30",
+      "buyPrice": 21359188.19,
+      "sellPrice": 21273921.97,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 237.09,
+      "effectivePrice": 21316555.08,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 237.45,
-      "sellPrice": 236.5,
-      "date": "2026-11-30",
+      "buyPrice": 21348529.91,
+      "sellPrice": 21263263.69,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.97,
+      "effectivePrice": 21305896.8,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 237.33,
-      "sellPrice": 236.38,
-      "date": "2026-11-30",
+      "buyPrice": 21337871.64,
+      "sellPrice": 21252605.41,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.86,
+      "effectivePrice": 21295238.52,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 237.21,
-      "sellPrice": 236.27,
-      "date": "2026-11-30",
+      "buyPrice": 21327213.36,
+      "sellPrice": 21241947.14,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.74,
+      "effectivePrice": 21284580.25,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 237.45,
-      "sellPrice": 236.38,
-      "date": "2026-11-30",
+      "buyPrice": 21348529.91,
+      "sellPrice": 21252605.41,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.91,
+      "effectivePrice": 21300567.66,
       "spreadPercent": 0.45
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 237.1,
-      "sellPrice": 236.15,
-      "date": "2026-11-30",
+      "buyPrice": 21316555.08,
+      "sellPrice": 21231288.86,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.63,
+      "effectivePrice": 21273921.97,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 236.98,
-      "sellPrice": 236.03,
-      "date": "2026-11-30",
+      "buyPrice": 21305896.8,
+      "sellPrice": 21220630.58,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.5,
+      "effectivePrice": 21263263.69,
       "spreadPercent": 0.4
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 236.98,
-      "sellPrice": 235.91,
-      "date": "2026-11-30",
+      "buyPrice": 21305896.8,
+      "sellPrice": 21209972.3,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.44,
+      "effectivePrice": 21257934.55,
       "spreadPercent": 0.45
     },
     {
-      "asset": "SUI",
+      "asset": "BTC",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 237.33,
-      "sellPrice": 236.38,
-      "date": "2026-11-30",
+      "buyPrice": 21337871.64,
+      "sellPrice": 21252605.41,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 236.86,
+      "effectivePrice": 21295238.52,
       "spreadPercent": 0.4
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 52.32,
-      "sellPrice": 52.11,
-      "date": "2026-11-30",
+      "buyPrice": 53.5,
+      "sellPrice": 53.29,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.22,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.39,
+      "spreadPercent": 0.39
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 52.29,
-      "sellPrice": 52.08,
-      "date": "2026-11-30",
+      "buyPrice": 53.48,
+      "sellPrice": 53.26,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.19,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.37,
+      "spreadPercent": 0.41
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 52.27,
-      "sellPrice": 52.06,
-      "date": "2026-11-30",
+      "buyPrice": 53.45,
+      "sellPrice": 53.24,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.17,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.34,
+      "spreadPercent": 0.39
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 52.24,
-      "sellPrice": 52.03,
-      "date": "2026-11-30",
+      "buyPrice": 53.42,
+      "sellPrice": 53.21,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.14,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.31,
+      "spreadPercent": 0.39
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 52.29,
-      "sellPrice": 52.06,
-      "date": "2026-11-30",
+      "buyPrice": 53.48,
+      "sellPrice": 53.24,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.17,
-      "spreadPercent": 0.44
+      "effectivePrice": 53.36,
+      "spreadPercent": 0.45
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 52.21,
-      "sellPrice": 52,
-      "date": "2026-11-30",
+      "buyPrice": 53.4,
+      "sellPrice": 53.18,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.11,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.29,
+      "spreadPercent": 0.41
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 52.19,
-      "sellPrice": 51.98,
-      "date": "2026-11-30",
+      "buyPrice": 53.37,
+      "sellPrice": 53.16,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.08,
+      "effectivePrice": 53.27,
       "spreadPercent": 0.4
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 52.19,
-      "sellPrice": 51.95,
-      "date": "2026-11-30",
+      "buyPrice": 53.37,
+      "sellPrice": 53.13,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.07,
-      "spreadPercent": 0.46
+      "effectivePrice": 53.25,
+      "spreadPercent": 0.45
     },
     {
       "asset": "ADA",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 52.27,
-      "sellPrice": 52.06,
-      "date": "2026-11-30",
+      "buyPrice": 53.45,
+      "sellPrice": 53.24,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 52.17,
-      "spreadPercent": 0.4
+      "effectivePrice": 53.34,
+      "spreadPercent": 0.39
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 235.22,
-      "sellPrice": 234.28,
-      "date": "2026-11-30",
+      "buyPrice": 1155.66,
+      "sellPrice": 1151.05,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.75,
+      "effectivePrice": 1153.36,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 235.1,
-      "sellPrice": 234.16,
-      "date": "2026-11-30",
+      "buyPrice": 1155.09,
+      "sellPrice": 1150.47,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.63,
+      "effectivePrice": 1152.78,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 234.98,
-      "sellPrice": 234.04,
-      "date": "2026-11-30",
+      "buyPrice": 1154.51,
+      "sellPrice": 1149.9,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.51,
+      "effectivePrice": 1152.2,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 234.87,
-      "sellPrice": 233.93,
-      "date": "2026-11-30",
+      "buyPrice": 1153.93,
+      "sellPrice": 1149.32,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.4,
+      "effectivePrice": 1151.63,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 235.1,
-      "sellPrice": 234.04,
-      "date": "2026-11-30",
+      "buyPrice": 1155.09,
+      "sellPrice": 1149.9,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.57,
+      "effectivePrice": 1152.49,
       "spreadPercent": 0.45
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 234.75,
-      "sellPrice": 233.81,
-      "date": "2026-11-30",
+      "buyPrice": 1153.36,
+      "sellPrice": 1148.74,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.28,
+      "effectivePrice": 1151.05,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 234.63,
-      "sellPrice": 233.69,
-      "date": "2026-11-30",
+      "buyPrice": 1152.78,
+      "sellPrice": 1148.17,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.16,
+      "effectivePrice": 1150.47,
       "spreadPercent": 0.4
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 234.63,
-      "sellPrice": 233.57,
-      "date": "2026-11-30",
+      "buyPrice": 1152.78,
+      "sellPrice": 1147.59,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.1,
+      "effectivePrice": 1150.18,
       "spreadPercent": 0.45
     },
     {
-      "asset": "DOT",
+      "asset": "NEAR",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 234.98,
-      "sellPrice": 234.04,
-      "date": "2026-11-30",
+      "buyPrice": 1154.51,
+      "sellPrice": 1149.9,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 234.51,
+      "effectivePrice": 1152.2,
       "spreadPercent": 0.4
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 21.07,
-      "sellPrice": 20.99,
-      "date": "2026-11-30",
+      "buyPrice": 21.38,
+      "sellPrice": 21.3,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 21.03,
+      "effectivePrice": 21.34,
       "spreadPercent": 0.38
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 21.06,
-      "sellPrice": 20.97,
-      "date": "2026-11-30",
+      "buyPrice": 21.37,
+      "sellPrice": 21.29,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 21.02,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.33,
+      "spreadPercent": 0.38
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 21.05,
-      "sellPrice": 20.96,
-      "date": "2026-11-30",
+      "buyPrice": 21.36,
+      "sellPrice": 21.28,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 21.01,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.32,
+      "spreadPercent": 0.38
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 21.04,
-      "sellPrice": 20.95,
-      "date": "2026-11-30",
+      "buyPrice": 21.35,
+      "sellPrice": 21.27,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 20.99,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.31,
+      "spreadPercent": 0.38
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 21.06,
-      "sellPrice": 20.96,
-      "date": "2026-11-30",
+      "buyPrice": 21.37,
+      "sellPrice": 21.28,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 21.01,
-      "spreadPercent": 0.48
+      "effectivePrice": 21.33,
+      "spreadPercent": 0.42
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 21.03,
-      "sellPrice": 20.94,
-      "date": "2026-11-30",
+      "buyPrice": 21.34,
+      "sellPrice": 21.25,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 20.98,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.3,
+      "spreadPercent": 0.42
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 21.02,
-      "sellPrice": 20.93,
-      "date": "2026-11-30",
+      "buyPrice": 21.33,
+      "sellPrice": 21.24,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 20.98,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.28,
+      "spreadPercent": 0.42
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 21.02,
-      "sellPrice": 20.92,
-      "date": "2026-11-30",
+      "buyPrice": 21.33,
+      "sellPrice": 21.23,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 20.97,
-      "spreadPercent": 0.48
+      "effectivePrice": 21.28,
+      "spreadPercent": 0.47
     },
     {
       "asset": "DOGE",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 21.05,
-      "sellPrice": 20.96,
-      "date": "2026-11-30",
+      "buyPrice": 21.36,
+      "sellPrice": 21.28,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 21.01,
-      "spreadPercent": 0.43
+      "effectivePrice": 21.32,
+      "spreadPercent": 0.38
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "Binance",
-      "buyPrice": 2338.38,
-      "sellPrice": 2329.05,
-      "date": "2026-11-30",
+      "buyPrice": 240.83,
+      "sellPrice": 239.87,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2333.72,
+      "effectivePrice": 240.35,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "Bybit",
-      "buyPrice": 2337.22,
-      "sellPrice": 2327.88,
-      "date": "2026-11-30",
+      "buyPrice": 240.71,
+      "sellPrice": 239.75,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2332.55,
+      "effectivePrice": 240.23,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "OKX",
-      "buyPrice": 2336.05,
-      "sellPrice": 2326.72,
-      "date": "2026-11-30",
+      "buyPrice": 240.59,
+      "sellPrice": 239.63,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2331.39,
+      "effectivePrice": 240.11,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "KuCoin",
-      "buyPrice": 2334.88,
-      "sellPrice": 2325.55,
-      "date": "2026-11-30",
+      "buyPrice": 240.47,
+      "sellPrice": 239.51,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2330.22,
+      "effectivePrice": 239.99,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "HTX",
-      "buyPrice": 2337.22,
-      "sellPrice": 2326.72,
-      "date": "2026-11-30",
+      "buyPrice": 240.71,
+      "sellPrice": 239.63,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2331.97,
+      "effectivePrice": 240.17,
       "spreadPercent": 0.45
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "Bitget",
-      "buyPrice": 2333.72,
-      "sellPrice": 2324.38,
-      "date": "2026-11-30",
+      "buyPrice": 240.35,
+      "sellPrice": 239.39,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2329.05,
+      "effectivePrice": 239.87,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "Gate.io",
-      "buyPrice": 2332.55,
-      "sellPrice": 2323.21,
-      "date": "2026-11-30",
+      "buyPrice": 240.23,
+      "sellPrice": 239.27,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2327.88,
+      "effectivePrice": 239.75,
       "spreadPercent": 0.4
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "MEXC",
-      "buyPrice": 2332.55,
-      "sellPrice": 2322.05,
-      "date": "2026-11-30",
+      "buyPrice": 240.23,
+      "sellPrice": 239.15,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2327.3,
+      "effectivePrice": 239.69,
       "spreadPercent": 0.45
     },
     {
-      "asset": "AVAX",
+      "asset": "SUI",
       "fiat": "LKR",
       "exchange": "Market Average",
-      "buyPrice": 2336.05,
-      "sellPrice": 2326.72,
-      "date": "2026-11-30",
+      "buyPrice": 240.59,
+      "sellPrice": 239.63,
+      "date": "2026-12-01",
       "paymentMethods": [
         "Bank Transfer",
         "Commercial Bank",
         "FriMi",
         "Sampath Vishwa"
       ],
-      "effectivePrice": 2331.39,
+      "effectivePrice": 240.11,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "Binance",
+      "buyPrice": 239.49,
+      "sellPrice": 238.53,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 239.01,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "Bybit",
+      "buyPrice": 239.37,
+      "sellPrice": 238.41,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.89,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "OKX",
+      "buyPrice": 239.25,
+      "sellPrice": 238.3,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.78,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "KuCoin",
+      "buyPrice": 239.13,
+      "sellPrice": 238.18,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.66,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "HTX",
+      "buyPrice": 239.37,
+      "sellPrice": 238.3,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.84,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "Bitget",
+      "buyPrice": 239.01,
+      "sellPrice": 238.06,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.53,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "Gate.io",
+      "buyPrice": 238.89,
+      "sellPrice": 237.94,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.41,
+      "spreadPercent": 0.4
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "MEXC",
+      "buyPrice": 238.89,
+      "sellPrice": 237.82,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.35,
+      "spreadPercent": 0.45
+    },
+    {
+      "asset": "DOT",
+      "fiat": "LKR",
+      "exchange": "Market Average",
+      "buyPrice": 239.25,
+      "sellPrice": 238.3,
+      "date": "2026-12-01",
+      "paymentMethods": [
+        "Bank Transfer",
+        "Commercial Bank",
+        "FriMi",
+        "Sampath Vishwa"
+      ],
+      "effectivePrice": 238.78,
       "spreadPercent": 0.4
     }
   ]

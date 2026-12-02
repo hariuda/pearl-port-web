@@ -13,10 +13,23 @@ export const UTASL_FUNDS: string[] = [
   "CT Smith Equity Fund",
   "CT Smith Gilt-Edged Fund",
   "CT Smith High Yield Fund",
+  "Ceybank Century Growth",
+  "Ceybank Gilt Edge Fund (A Series)",
+  "Ceybank High Yield Fund",
+  "Ceybank Savings Plus Money Market Fund",
+  "Ceybank Surakum Fund",
+  "Ceybank Unit Trust",
+  "JB Vantage Credit Opportunity Fund",
+  "JB Vantage Money Market Fund",
+  "JB Vantage Short Term Gilt Fund",
+  "JB Vantage Value Equity Fund",
   "LYNEAR Wealth Dynamic Opportunities Fund",
   "LYNEAR Wealth Income Fund",
   "LYNEAR Wealth Liquid Money Fund",
   "LYNEAR Wealth Optimal Yield Fund",
+  "NAMAL Growth Fund",
+  "NAMAL High Yield Fund",
+  "NAMAL Income Fund",
   "NDB Wealth Gilt Edged Fund",
   "NDB Wealth Growth & Income Fund",
   "NDB Wealth Growth Fund",
@@ -25,6 +38,7 @@ export const UTASL_FUNDS: string[] = [
   "NDB Wealth Islamic Money Plus Fund",
   "NDB Wealth Money Fund",
   "NDB Wealth Money Plus Fund",
+  "National Equity Fund",
   "Premier Money Market Fund",
   "Senfin Consumer Staples Fund",
   "Senfin Dividend Fund",
@@ -35,7 +49,10 @@ export const UTASL_FUNDS: string[] = [
   "Senfin Money Market Fund",
   "Senfin Select Factor Fund",
   "Senfin Shariah Balanced Fund",
-  "Senfin Shariah Income Fund"
+  "Senfin Shariah Income Fund",
+  "Softlogic Equity Fund",
+  "Softlogic Income Fund",
+  "Softlogic Money Market Fund"
 ];
 
 export const fallbackUtaslFunds: UtaslFundPrice[] = [
@@ -47,6 +64,16 @@ export const fallbackUtaslFunds: UtaslFundPrice[] = [
   { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith Equity Fund", sellingPrice: 73.65, buyingPrice: 70.15, date: "01 Dec 2026", effectiveNav: 70.15 },
   { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith Gilt-Edged Fund", sellingPrice: 18.8545, buyingPrice: 18.8545, date: "01 Dec 2026", effectiveNav: 18.8545 },
   { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith High Yield Fund", sellingPrice: 21.6749, buyingPrice: 21.6749, date: "01 Dec 2026", effectiveNav: 21.6749 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Unit Trust", sellingPrice: 49.96, buyingPrice: 47.78, date: "01 Dec 2026", effectiveNav: 47.78 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Century Growth", sellingPrice: 176.97, buyingPrice: 169.57, date: "01 Dec 2026", effectiveNav: 169.57 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Savings Plus Money Market Fund", sellingPrice: 20.094, buyingPrice: 20.094, date: "01 Dec 2026", effectiveNav: 20.094 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Surakum Fund", sellingPrice: 24.2227, buyingPrice: 24.2227, date: "01 Dec 2026", effectiveNav: 24.2227 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Gilt Edge Fund (A Series)", sellingPrice: 25.9245, buyingPrice: 25.9245, date: "01 Dec 2026", effectiveNav: 25.9245 },
+  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank High Yield Fund", sellingPrice: 27.1783, buyingPrice: 27.1783, date: "01 Dec 2026", effectiveNav: 27.1783 },
+  { company: "JB Financial (Pvt) Ltd", fundName: "JB Vantage Credit Opportunity Fund", sellingPrice: 10.8299, buyingPrice: 10.8299, date: "01 Dec 2026", effectiveNav: 10.8299 },
+  { company: "JB Financial (Pvt) Ltd", fundName: "JB Vantage Money Market Fund", sellingPrice: 56.7622, buyingPrice: 56.7622, date: "01 Dec 2026", effectiveNav: 56.7622 },
+  { company: "JB Financial (Pvt) Ltd", fundName: "JB Vantage Short Term Gilt Fund", sellingPrice: 30.2952, buyingPrice: 30.2952, date: "01 Dec 2026", effectiveNav: 30.2952 },
+  { company: "JB Financial (Pvt) Ltd", fundName: "JB Vantage Value Equity Fund", sellingPrice: 86.096, buyingPrice: 81.7552, date: "01 Dec 2026", effectiveNav: 81.7552 },
   { company: "LYNEAR Wealth Mangament (Pvt) Ltd", fundName: "LYNEAR Wealth Dynamic Opportunities Fund", sellingPrice: 317.0909, buyingPrice: 301.5153, date: "01 Dec 2026", effectiveNav: 301.5153 },
   { company: "LYNEAR Wealth Mangament (Pvt) Ltd", fundName: "LYNEAR Wealth Income Fund", sellingPrice: 190.4739, buyingPrice: 186.661, date: "01 Dec 2026", effectiveNav: 186.661 },
   { company: "LYNEAR Wealth Mangament (Pvt) Ltd", fundName: "LYNEAR Wealth Liquid Money Fund", sellingPrice: 119.8134, buyingPrice: 119.8134, date: "01 Dec 2026", effectiveNav: 119.8134 },
@@ -59,6 +86,10 @@ export const fallbackUtaslFunds: UtaslFundPrice[] = [
   { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Money Plus Fund", sellingPrice: 44.9616, buyingPrice: 44.9616, date: "01 Dec 2026", effectiveNav: 44.9616 },
   { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Money Fund", sellingPrice: 40.7721, buyingPrice: 40.7721, date: "01 Dec 2026", effectiveNav: 40.7721 },
   { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Islamic Money Plus Fund", sellingPrice: 27.7814, buyingPrice: 27.7814, date: "01 Dec 2026", effectiveNav: 27.7814 },
+  { company: "National Asset Management Limited", fundName: "NAMAL Growth Fund", sellingPrice: 349.4313, buyingPrice: 337.0963, date: "01 Dec 2026", effectiveNav: 337.0963 },
+  { company: "National Asset Management Limited", fundName: "National Equity Fund", sellingPrice: 75.2635, buyingPrice: 72.5303, date: "01 Dec 2026", effectiveNav: 72.5303 },
+  { company: "National Asset Management Limited", fundName: "NAMAL Income Fund", sellingPrice: 16.4314, buyingPrice: 16.4314, date: "01 Dec 2026", effectiveNav: 16.4314 },
+  { company: "National Asset Management Limited", fundName: "NAMAL High Yield Fund", sellingPrice: 49.3186, buyingPrice: 49.3186, date: "01 Dec 2026", effectiveNav: 49.3186 },
   { company: "Premier Wealth Management Limited", fundName: "Premier Money Market Fund", sellingPrice: 36.0447, buyingPrice: 36.0447, date: "01 Dec 2026", effectiveNav: 36.0447 },
   { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Money Market Fund", sellingPrice: 30.6943, buyingPrice: 30.6943, date: "01 Dec 2026", effectiveNav: 30.6943 },
   { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Shariah Income Fund", sellingPrice: 19.8441, buyingPrice: 19.8441, date: "01 Dec 2026", effectiveNav: 19.8441 },
@@ -69,7 +100,10 @@ export const fallbackUtaslFunds: UtaslFundPrice[] = [
   { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Financial Services Fund", sellingPrice: 22.25, buyingPrice: 21.8, date: "01 Dec 2026", effectiveNav: 21.8 },
   { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Consumer Staples Fund", sellingPrice: 21.09, buyingPrice: 20.67, date: "01 Dec 2026", effectiveNav: 20.67 },
   { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Insurance Sector Fund", sellingPrice: 18.64, buyingPrice: 18.27, date: "01 Dec 2026", effectiveNav: 18.27 },
-  { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Select Factor Fund", sellingPrice: 13.58, buyingPrice: 13.31, date: "01 Dec 2026", effectiveNav: 13.31 }
+  { company: "Senfin Asset Management (Pvt) Ltd", fundName: "Senfin Select Factor Fund", sellingPrice: 13.58, buyingPrice: 13.31, date: "01 Dec 2026", effectiveNav: 13.31 },
+  { company: "Softlogic Asset Management (Pvt) Ltd", fundName: "Softlogic Money Market Fund", sellingPrice: 197.9953, buyingPrice: 197.9953, date: "01 Dec 2026", effectiveNav: 197.9953 },
+  { company: "Softlogic Asset Management (Pvt) Ltd", fundName: "Softlogic Equity Fund", sellingPrice: 261.8289, buyingPrice: 248.5562, date: "01 Dec 2026", effectiveNav: 248.5562 },
+  { company: "Softlogic Asset Management (Pvt) Ltd", fundName: "Softlogic Income Fund", sellingPrice: 105.4205, buyingPrice: 105.4205, date: "01 Dec 2026", effectiveNav: 105.4205 }
 ];
 
 function normalize(text: string): string {

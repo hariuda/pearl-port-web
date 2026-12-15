@@ -5,21 +5,57 @@ import { UtaslFundPrice } from '../types';
  * Sourced from: https://www.utasl.lk/unit-prices/
  */
 export const UTASL_FUNDS: string[] = [
-  "Ceybank Century Growth",
-  "Ceybank Gilt Edge Fund (A Series)",
-  "Ceybank High Yield Fund",
-  "Ceybank Savings Plus Money Market Fund",
-  "Ceybank Surakum Fund",
-  "Ceybank Unit Trust"
+  "Assetline Income Fund",
+  "Assetline Income Plus Growth Fund",
+  "CT Smith Equity Fund",
+  "CT Smith Gilt-Edged Fund",
+  "CT Smith High Yield Fund",
+  "First Capital Equity Fund (FCEF)",
+  "First Capital Fixed income Fund",
+  "First Capital Gilt Edged Fund",
+  "First Capital Money Market Fund",
+  "First Capital Money Plus Fund",
+  "First Capital Wealth Fund",
+  "NAMAL Growth Fund",
+  "NAMAL High Yield Fund",
+  "NAMAL Income Fund",
+  "NDB Wealth Gilt Edged Fund",
+  "NDB Wealth Growth & Income Fund",
+  "NDB Wealth Growth Fund",
+  "NDB Wealth Income Fund",
+  "NDB Wealth Income Plus Fund",
+  "NDB Wealth Islamic Money Plus Fund",
+  "NDB Wealth Money Fund",
+  "NDB Wealth Money Plus Fund",
+  "National Equity Fund",
+  "Premier Money Market Fund"
 ];
 
 export const fallbackUtaslFunds: UtaslFundPrice[] = [
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Unit Trust", sellingPrice: 50.01, buyingPrice: 47.83, date: "11 Dec 2026", effectiveNav: 47.83 },
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Century Growth", sellingPrice: 177.59, buyingPrice: 170.16, date: "11 Dec 2026", effectiveNav: 170.16 },
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Savings Plus Money Market Fund", sellingPrice: 20.1421, buyingPrice: 20.1421, date: "11 Dec 2026", effectiveNav: 20.1421 },
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Surakum Fund", sellingPrice: 24.2673, buyingPrice: 24.2673, date: "11 Dec 2026", effectiveNav: 24.2673 },
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank Gilt Edge Fund (A Series)", sellingPrice: 25.9857, buyingPrice: 25.9857, date: "11 Dec 2026", effectiveNav: 25.9857 },
-  { company: "Ceybank Asset Management Ltd", fundName: "Ceybank High Yield Fund", sellingPrice: 27.249, buyingPrice: 27.249, date: "11 Dec 2026", effectiveNav: 27.249 }
+  { company: "Assetline Capital (Pvt) Ltd", fundName: "Assetline Income Fund", sellingPrice: 31.6934, buyingPrice: 31.6934, date: "14 Dec 2026", effectiveNav: 31.6934 },
+  { company: "Assetline Capital (Pvt) Ltd", fundName: "Assetline Income Plus Growth Fund", sellingPrice: 31.9813, buyingPrice: 31.5371, date: "14 Dec 2026", effectiveNav: 31.5371 },
+  { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith Equity Fund", sellingPrice: 73.91, buyingPrice: 70.39, date: "14 Dec 2026", effectiveNav: 70.39 },
+  { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith Gilt-Edged Fund", sellingPrice: 18.8996, buyingPrice: 18.8996, date: "14 Dec 2026", effectiveNav: 18.8996 },
+  { company: "CT Smith Asset Management (Pvt) Ltd", fundName: "CT Smith High Yield Fund", sellingPrice: 21.746, buyingPrice: 21.746, date: "14 Dec 2026", effectiveNav: 21.746 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Equity Fund (FCEF)", sellingPrice: 4491.03, buyingPrice: 4423.66, date: "14 Dec 2026", effectiveNav: 4423.66 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Fixed income Fund", sellingPrice: 4709.48, buyingPrice: 4709.48, date: "14 Dec 2026", effectiveNav: 4709.48 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Gilt Edged Fund", sellingPrice: 2857.16, buyingPrice: 2857.16, date: "14 Dec 2026", effectiveNav: 2857.16 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Money Market Fund", sellingPrice: 3859.08, buyingPrice: 3859.08, date: "14 Dec 2026", effectiveNav: 3859.08 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Wealth Fund", sellingPrice: 2372.07, buyingPrice: 2372.07, date: "14 Dec 2026", effectiveNav: 2372.07 },
+  { company: "First Capital Asset Management Limited", fundName: "First Capital Money Plus Fund", sellingPrice: 1230.12, buyingPrice: 1230.12, date: "14 Dec 2026", effectiveNav: 1230.12 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Growth Fund", sellingPrice: 23.28, buyingPrice: 22.8, date: "14 Dec 2026", effectiveNav: 22.8 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Growth & Income Fund", sellingPrice: 128.51, buyingPrice: 125.72, date: "14 Dec 2026", effectiveNav: 125.72 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Income Fund", sellingPrice: 37.3815, buyingPrice: 37.3815, date: "14 Dec 2026", effectiveNav: 37.3815 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Gilt Edged Fund", sellingPrice: 43.3714, buyingPrice: 43.3714, date: "14 Dec 2026", effectiveNav: 43.3714 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Income Plus Fund", sellingPrice: 34.7738, buyingPrice: 34.7738, date: "14 Dec 2026", effectiveNav: 34.7738 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Money Plus Fund", sellingPrice: 45.1054, buyingPrice: 45.1054, date: "14 Dec 2026", effectiveNav: 45.1054 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Money Fund", sellingPrice: 40.8997, buyingPrice: 40.8997, date: "14 Dec 2026", effectiveNav: 40.8997 },
+  { company: "NDB Wealth Management Ltd", fundName: "NDB Wealth Islamic Money Plus Fund", sellingPrice: 27.8655, buyingPrice: 27.8655, date: "14 Dec 2026", effectiveNav: 27.8655 },
+  { company: "National Asset Management Limited", fundName: "NAMAL Growth Fund", sellingPrice: 348.6632, buyingPrice: 336.2882, date: "14 Dec 2026", effectiveNav: 336.2882 },
+  { company: "National Asset Management Limited", fundName: "National Equity Fund", sellingPrice: 75.0651, buyingPrice: 72.3302, date: "14 Dec 2026", effectiveNav: 72.3302 },
+  { company: "National Asset Management Limited", fundName: "NAMAL Income Fund", sellingPrice: 16.4845, buyingPrice: 16.4845, date: "14 Dec 2026", effectiveNav: 16.4845 },
+  { company: "National Asset Management Limited", fundName: "NAMAL High Yield Fund", sellingPrice: 49.4833, buyingPrice: 49.4833, date: "14 Dec 2026", effectiveNav: 49.4833 },
+  { company: "Premier Wealth Management Limited", fundName: "Premier Money Market Fund", sellingPrice: 36.1645, buyingPrice: 36.1645, date: "14 Dec 2026", effectiveNav: 36.1645 }
 ];
 
 function normalize(text: string): string {

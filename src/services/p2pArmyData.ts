@@ -1,7 +1,7 @@
 import { P2pArmyPrice } from '../types';
 
 // Baseline USDT/LKR P2P reference rates across major P2P exchanges (Sri Lanka)
-const DEFAULT_USDT_BASE = 354.38;
+const DEFAULT_USDT_BASE = 354.30;
 
 const exchangeSpreads: [string, number, number][] = [
   ["Binance", 1.002, 0.998],
@@ -19,17 +19,13 @@ const exchangeSpreads: [string, number, number][] = [
 const fallbackSpotUsdt: Record<string, number> = {
   USDT: 1,
   USDC: 1,
-  DOGE: 0.04672369,
-  AVAX: 5.96,
-  SOL: 57.3,
-  BTC: 45582,
-  SUI: 0.566592,
-  ETH: 1467.18,
-  ADA: 0.128828,
-  BNB: 440.62,
-  XRP: 0.767206,
-  LINK: 7.54,
-  DOT: 0.575996
+  ADA: 0.13022,
+  ETH: 1493.28,
+  SOL: 58.3,
+  NEAR: 2.35,
+  DOT: 0.584965,
+  DOGE: 0.04760796,
+  AVAX: 6.05
 };
 
 // Memory cache

@@ -19,18 +19,18 @@ const exchangeSpreads: [string, number, number][] = [
 const fallbackSpotUsdt: Record<string, number> = {
   USDT: 1,
   USDC: 1,
-  DOGE: 0.0470218,
-  AVAX: 5.57,
-  ETH: 1552.17,
-  SUI: 0.546812,
-  LINK: 7.44,
-  DOT: 0.514035,
-  SOL: 59.23,
-  XRP: 0.76422,
-  NEAR: 2.14,
-  BNB: 459.35,
-  ADA: 0.122346,
-  BTC: 48610
+  DOGE: 0.04698905,
+  SOL: 59.45,
+  BNB: 460.56,
+  BTC: 48657,
+  LINK: 7.46,
+  ETH: 1557.37,
+  ADA: 0.122683,
+  DOT: 0.51628,
+  NEAR: 2.15,
+  AVAX: 5.58,
+  SUI: 0.548601,
+  XRP: 0.767343
 };
 
 // Memory cache

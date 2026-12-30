@@ -20,40 +20,40 @@ export interface TradeSummaryFetchResult {
 }
 
 export const fallbackAspiData: AspiData = {
-  value: 20642.84,
-  change: -35.97,
-  percentage: -0.17
+  value: 20679.67,
+  change: 36.83,
+  percentage: 0.18
 };
 
 export const fallbackStockPrices: Record<string, number> = {
-  'COMB.N0000': 207.75,
-  'COMB': 207.75,
+  'COMB.N0000': 208,
+  'COMB': 208,
   'HNB.N0000': 390,
   'HNB': 390,
-  'SAMP.N0000': 150,
-  'SAMP': 150,
+  'SAMP.N0000': 150.5,
+  'SAMP': 150.5,
   'JKH.N0000': 18.4,
   'JKH': 18.4,
-  'HAYL.N0000': 225,
-  'HAYL': 225,
-  'DIAL.N0000': 45,
-  'DIAL': 45,
-  'HHL.N0000': 31.8,
-  'HHL': 31.8,
-  'LOLC.N0000': 396,
-  'LOLC': 396,
+  'HAYL.N0000': 225.75,
+  'HAYL': 225.75,
+  'DIAL.N0000': 45.3,
+  'DIAL': 45.3,
+  'HHL.N0000': 31.9,
+  'HHL': 31.9,
+  'LOLC.N0000': 400,
+  'LOLC': 400,
   'CALT.N0000': 40.2,
   'CALT': 40.2,
-  'FCT.N0000': 26.2,
-  'FCT': 26.2,
-  'ACL.N0000': 95,
-  'ACL': 95,
-  'TILE.N0000': 38.6,
-  'TILE': 38.6,
-  'RCL.N0000': 42.8,
-  'RCL': 42.8,
-  'HEMA.N0000': 31.8,
-  'HEMA': 31.8
+  'FCT.N0000': 25.1,
+  'FCT': 25.1,
+  'ACL.N0000': 95.1,
+  'ACL': 95.1,
+  'TILE.N0000': 38.7,
+  'TILE': 38.7,
+  'RCL.N0000': 43.2,
+  'RCL': 43.2,
+  'HEMA.N0000': 31.9,
+  'HEMA': 31.9
 };
 
 /**
